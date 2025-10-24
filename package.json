@@ -1,0 +1,25 @@
+{
+  "name": "vault-website",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "nodemon": "^3.1.10",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.11"
+  },
+  "dependencies": {
+    "firebase": "^11.10.0",
+    "framer-motion": "^12.23.0",
+    "react-router-dom": "^7.6.3",
+    "sonner": "^2.0.6"
+  }
+}
